@@ -1,0 +1,23 @@
+**git** 
+
+link of documentation of chai aur code
+--   https://docs.chaicode.com/youtube/chai-aur-git/terminology/
+
+git status
+-it gives us current status of repo
+
+git init 
+--used to create new git repository 
+    "means start tracking this folder with git"
+
+git add file1 file2
+--to add file (staging)
+
+git add .
+--for all file
+
+git commit -m "commit messege"
+--kind of saving the progession/changes
+
+git log
+--show history of your repo 
