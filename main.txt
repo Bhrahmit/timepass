@@ -8,7 +8,7 @@ git status
 
 git init 
 --used to create new git repository 
-    "means start tracking this folder with git"
+"means start tracking this folder with git"
 
 git add file1 file2
 --to add file (staging)
@@ -21,3 +21,30 @@ git commit -m "commit messege"
 
 git log
 --show history of your repo 
+
+git log --oneline
+--show history in short lines
+
+.gitignore
+--in this file whatever file name you write will not be tracked(like .env files)
+
+git branch
+--tells you that in which branch you are in 
+
+git branch "name of branch"
+--create new branch
+
+git switch "name of the branch"
+--switches to that branch
+
+git switch -c "name of the branch"
+--switches to that branch and if it does not exist that it will directly create that new branch 
+and header moves to that branch 
+
+git checkout "branch name"
+--check that branch if it exists and 
+  if exists then switch to that branch
+  if not exists then it says not any file exists
+
+git merge "branch name"
+--first go to master branch and then apply this command to merge that file to main branch
