@@ -48,3 +48,7 @@ git checkout "branch name"
 
 git merge "branch name"
 --first go to master branch and then apply this command to merge that file to main branch
+
+git stash
+--in case you still have not decided that you will add/commit new changes we use this command
+  it saves work temporirly while switching to new branch
