@@ -34,6 +34,9 @@ git branch
 git branch "name of branch"
 --create new branch
 
+git branch -M main
+--rename current branch 
+
 git switch "name of the branch"
 --switches to that branch
 
@@ -52,3 +55,23 @@ git merge "branch name"
 git stash
 --in case you still have not decided that you will add/commit new changes we use this command
   it saves work temporirly while switching to new branch
+
+git remote -v
+This will show you the remote url of your repository.
+
+git remote add origin <url>
+--connecting your local project to your github project
+  (needs to run for every new project to estblish connection)
+  here origin is your remote repo. name (changeble)
+  you will find url when you create new repo in github
+
+git push -u origin main
+--here origin is your remote repo name 
+  and main is your local repo name
+  and -u is use for setting upstream branch
+  upstream means link which means when you push something in this branch it will autometically push 
+  it to your selcted remote repo 
+  like you push something on main it will automatically push it to origin
+
+git pull origin main
+--To pull code from a remote repository
